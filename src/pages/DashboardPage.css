@@ -1,0 +1,180 @@
+/* =======================
+   GLOBAL
+======================= */
+
+.dashboard-container {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dashboard-logo {
+  font-weight: 800;
+  color: #6366f1;
+}
+
+.account-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 6px 14px;
+  border: 1px solid #c7d2fe;
+  background: white;
+}
+
+.user-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =======================
+   LAYOUT
+======================= */
+
+.dashboard-main {
+  display: flex;
+}
+
+.dashboard-sidebar {
+  width: 240px;
+  padding: 24px;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+}
+
+.nav-item {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: none;
+}
+
+.nav-item.active {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/* =======================
+   LATEST CARD
+======================= */
+
+.latest-card {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 24px;
+  padding: 24px;
+  color: white;
+  margin-bottom: 32px;
+}
+
+.latest-metrics {
+  display: flex;
+  gap: 32px;
+}
+
+/* =======================
+   PROGRESS RING
+======================= */
+
+.progress-ring {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: conic-gradient(#fff var(--percent), rgba(255,255,255,0.25) 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-ring span {
+  background: white;
+  color: #4f46e5;
+  padding: 12px;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+/* =======================
+   FIXED CAROUSEL
+======================= */
+
+.carousel-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  overflow: hidden;
+}
+
+.carousel-card {
+  width: 260px;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 16px;
+  opacity: 0.6;
+  transition: all 0.4s ease;
+}
+
+.carousel-card.active {
+  width: 320px;
+  height: 210px;
+  opacity: 1;
+}
+
+.carousel-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =======================
+   CTA
+======================= */
+
+.start-journey-button {
+  margin-left: 24px;
+  padding: 16px 32px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-weight: 800;
+}
+
+/* =======================
+   SECTIONS
+======================= */
+
+.dashboard-section {
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-top: 32px;
+}
